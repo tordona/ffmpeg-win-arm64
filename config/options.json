@@ -713,5 +713,17 @@
         }
       ]
     }
-  }
+  },
+  "hotfixes": [
+    {
+      "flag": "extra-libs",
+      "value": "-lmpg123 -lshlwapi",
+      "version": {
+        "min": "7",
+        "max": "9.0"
+      },
+      "daily": "false",
+      "note": "FFmpeg < 9.1 LAME 4.0 pkg-config support"
+    }
+  ]
 }
