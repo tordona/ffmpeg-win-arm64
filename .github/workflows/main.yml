@@ -262,13 +262,12 @@ jobs:
         build_type: "${{ matrix.build_type }}"
         build_config: "${{ steps.ffmpeg-config-setup.outputs.build_config }}"
         build_file_ref: "${{ steps.ffmpeg-config-setup.outputs.build_file_ref }}"
-      continue-on-error: true
       working-directory: ./source
       run: |
         echo "📢 Configure FFmpeg Build with Library Options"
         bash ../.github/scripts/config_ffmpeg.sh
     - name: '🪵 Log: Show FFmpeg Build Config'
-      if: steps.configure-ffmpeg.outcome == 'failure'
+      if: failure() && steps.configure-ffmpeg.outcome == 'failure'
       run: |
         log="./source/ffbuild/config.log"
         if [ -f "$log" ]; then

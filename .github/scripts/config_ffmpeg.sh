@@ -1,3 +1,5 @@
+set -o pipefail
+
 is_daily_build=$([[ "$release_tag" == *"daily-autobuild"* ]] && echo "true" || echo "false")
 
 generic_options="$(jq -r \
