@@ -43,11 +43,17 @@
       },
       {
         "option": "d3d11va",
-        "status": "enable"
-      },
+        "status": "enable",
+        "version": {
+          "max": "6"
+        }
+      },      
       {
         "option": "d3d12va",
-        "status": "enable"
+        "status": "enable",
+        "version": {
+          "min": "7"
+        }
       },
       {
         "option": "debug",
@@ -76,6 +82,13 @@
       {
         "option": "txtpages",
         "status": "disable"
+      },
+      {
+        "option": "htmlpages",
+        "status": "disable",
+        "version": {
+          "max": "6.1"
+        }
       }
     ],
     "standard": {
@@ -84,28 +97,28 @@
           "option": "gnutls",
           "package": "gnutls",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "gmp",
           "package": "gmp",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "amf",
           "package": "amf-headers",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "vaapi",
           "package": "libva",
           "version": {
-            "min": "7",
+            "min": "6",
             "max": "8.1"
           }
         }
@@ -117,147 +130,147 @@
           "option": "libaom",
           "package": "aom",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libfribidi",
           "package": "fribidi",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libgme",
           "package": "libgme",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libgsm",
           "package": "gsm",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libmp3lame",
           "package": "lame",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libopencore-amrnb",
           "package": "opencore-amr",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libopencore-amrwb",
           "package": "opencore-amr",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libopenjpeg",
           "package": "openjpeg2",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libopenmpt",
           "package": "libopenmpt",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libopus",
           "package": "opus",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libspeex",
           "package": "speex",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libsrt",
           "package": "srt",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libtheora",
           "package": "libtheora",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libvo-amrwbenc",
           "package": "vo-amrwbenc",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libvorbis",
           "package": "libvorbis",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libvpx",
           "package": "libvpx",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libwebp",
           "package": "libwebp",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libx264",
           "package": "libx264",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libx265",
           "package": "x265",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libxvid",
           "package": "xvidcore",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "sdl2",
           "package": "SDL2",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
@@ -302,84 +315,84 @@
           "package": "avisynth",
           "custom": "true",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libharfbuzz",
           "package": "harfbuzz",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "fontconfig",
           "package": "fontconfig",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libfreetype",
           "package": "freetype",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libssh",
           "package": "libssh",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libvidstab",
           "package": "vid.stab",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libopenh264",
           "package": "openh264",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libvmaf",
           "package": "vmaf",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libzimg",
           "package": "zimg",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libzmq",
           "package": "zeromq",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "librubberband",
           "package": "rubberband",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "openal",
           "package": "openal",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         }
       ],
@@ -395,14 +408,14 @@
           "option": "libass",
           "package": "libass",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "mediafoundation",
           "package": "qt6-multimedia-wmf",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         }
       ]
@@ -413,56 +426,56 @@
           "option": "frei0r",
           "package": "frei0r-plugins",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "ladspa",
           "package": "ladspa-sdk",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "ladspa",
           "package": "dlfcn",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "lcms2",
           "package": "lcms2",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libbs2b",
           "package": "libbs2b",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libcdio",
           "package": "libcdio",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libcdio",
           "package": "libcdio-paranoia",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libdav1d",
           "package": "dav1d",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
@@ -490,35 +503,35 @@
           "option": "libmysofa",
           "package": "libmysofa",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "librav1e",
           "package": "rav1e",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "librist",
           "package": "librist",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libshine",
           "package": "shine",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libsnappy",
           "package": "snappy",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
@@ -532,14 +545,14 @@
           "option": "libtwolame",
           "package": "twolame",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libzvbi",
           "package": "zvbi",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
@@ -553,7 +566,7 @@
           "option": "vulkan",
           "package": "spirv-headers",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         }
       ],
@@ -562,84 +575,84 @@
           "option": "libaribb24",
           "package": "aribb24",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "chromaprint",
           "package": "chromaprint",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libcodec2",
           "package": "codec2",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libkvazaar",
           "package": "kvazaar",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libaribcaption",
           "package": "libaribcaption",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libbluray",
           "package": "libbluray",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libilbc",
           "package": "libilbc",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libjxl",
           "package": "libjxl",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libmodplug",
           "package": "libmodplug",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libplacebo",
           "package": "libplacebo",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "libsoxr",
           "package": "libsoxr",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
           "option": "opencl",
           "package": "opencl-icd",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
@@ -653,7 +666,7 @@
           "option": "libshaderc",
           "package": "shaderc",
           "version": {
-            "min": "7",
+            "min": "6",
             "max": "8.1"
           },
           "daily": "false"
@@ -684,7 +697,7 @@
           "option": "vulkan",
           "package": "vulkan-loader",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
@@ -701,7 +714,7 @@
           "option": "libcaca",
           "package": "libcaca",
           "version": {
-            "min": "7"
+            "min": "6"
           }
         },
         {
@@ -719,7 +732,7 @@
       "flag": "extra-libs",
       "value": "-lmpg123 -lshlwapi",
       "version": {
-        "min": "7",
+        "min": "6",
         "max": "9.1"
       },
       "daily": "false",
