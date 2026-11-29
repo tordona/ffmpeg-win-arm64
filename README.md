@@ -7,12 +7,14 @@ FFmpeg builds for Windows on ARM (Qualcomm Snapdragon / ARM64)
 * Qualcomm Snapdragon 7c
 * Qualcomm Snapdragon 8cx
 * Qualcomm Snapdragon X
+* Qualcomm Snapdragon X2
 * Microsoft SQ Series
+* NVIDIA RTX Spark N1X
 
 ## Stable Releases
 Stable releases are based on the last three major releases with minor and patch versions.
 
-* [FFmpeg v9.0.2](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/9.0.2)
+* [FFmpeg v9.1](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/9.1)
 * [FFmpeg v8.1.3](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/8.1.3)
 * [FFmpeg v7.1.5](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/7.1.5)
 
