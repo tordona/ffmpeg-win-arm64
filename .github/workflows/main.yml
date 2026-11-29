@@ -173,12 +173,14 @@ jobs:
           --arg version "$target_version" \
           --arg prefix "$package_prefix" \
           --argjson is_daily_build "$is_daily_build" '
+          def ver: split(".") | map(tonumber) | [.[0], (.[1] // 0), (.[2] // 0)];
+          ($version | ver) as $v |
           [
             .options.standard[], .options.essentials[] 
             | .[] 
             | select(
-                .version.min <= $version and 
-                (if (.version | has("max")) then $version <= .version.max else true end) and
+                (.version.min | ver) <= $v and 
+                (if (.version | has("max")) then $v <= (.version.max | ver) else true end) and
                 (if $is_daily_build and has("daily") then (.daily | ascii_downcase) == "true" else true end) and
                 .custom != "true"
               ) 
@@ -205,12 +207,14 @@ jobs:
           --arg version "$target_version" \
           --arg prefix "$package_prefix" \
           --argjson is_daily_build "$is_daily_build" '
+          def ver: split(".") | map(tonumber) | [.[0], (.[1] // 0), (.[2] // 0)];
+          ($version | ver) as $v |
           [
             .options.standard[], .options.essentials[], .options.full[] 
             | .[] 
             | select(
-                .version.min <= $version and 
-                (if (.version | has("max")) then $version <= .version.max else true end) and
+                (.version.min | ver) <= $v and 
+                (if (.version | has("max")) then $v <= (.version.max | ver) else true end) and
                 (if $is_daily_build and has("daily") then (.daily | ascii_downcase) == "true" else true end) and
                 .custom != "true"
               ) 
@@ -243,7 +247,8 @@ jobs:
         target_version: ${{ needs.defaults.outputs.target_version }}
       run: |
         # MSYS package maybe outdated due to waiting for a tagged release
-        if awk "BEGIN {exit !($target_version >= 9)}"; then
+        major="${target_version%%.*}"
+        if (( major >= 9 )); then
           echo "📢 Grab latest nvcodec headers."
           git -c advice.detachedHead=false clone https://code.ffmpeg.org/FFmpeg/nv-codec-headers nv-codec-headers
           cd nv-codec-headers
