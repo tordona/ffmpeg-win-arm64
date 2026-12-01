@@ -43,10 +43,7 @@
       },
       {
         "option": "d3d11va",
-        "status": "enable",
-        "version": {
-          "max": "6"
-        }
+        "status": "enable"
       },      
       {
         "option": "d3d12va",
