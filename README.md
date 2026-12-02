@@ -15,8 +15,8 @@ FFmpeg builds for Windows on ARM (Qualcomm Snapdragon / ARM64)
 Stable releases are based on the major releases with minor and patch versions.
 
 * [FFmpeg v9.1](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/9.1)
-* [FFmpeg v8.1.3](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/8.1.3)
-* [FFmpeg v7.1.5](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/7.1.5)
+* [FFmpeg v8.1.4](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/8.1.4)
+* [FFmpeg v7.1.6](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/7.1.6)
 * [FFmpeg v6.1.6](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/6.1.6)
 
 ## Latest Release
