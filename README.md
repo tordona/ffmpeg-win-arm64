@@ -17,7 +17,7 @@ Stable releases are based on the major releases with minor and patch versions.
 * [FFmpeg v9.1](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/9.1)
 * [FFmpeg v8.1.4](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/8.1.4)
 * [FFmpeg v7.1.6](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/7.1.6)
-* [FFmpeg v6.1.6](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/6.1.6)
+* [FFmpeg v6.1.7](https://github.com/tordona/ffmpeg-win-arm64/releases/tag/6.1.7)
 
 ## Latest Release
 The latest release provides consistent URLs that always point to the most recent successful daily build.
