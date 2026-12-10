@@ -62,12 +62,13 @@ runs:
     shell: msys2 {0}
     working-directory: ./config
     run: |
+      temp_config=" --extra-cflags=-DGMP_STATICLIB"
       if [[ ${{ inputs.build_type }} == "full" ]]; then
-        temp_config=" --extra-cflags=-DLIBTWOLAME_STATIC"
+        temp_config+=" --extra-cflags=-DLIBTWOLAME_STATIC"
         temp_config+=" --extra-cflags=-DCAIRO_WIN32_STATIC_BUILD"
         temp_config+=" --extra-ldflags='-Wl,--allow-multiple-definition'"
-        echo "build_config=$build_config$temp_config" >> $GITHUB_ENV
       fi
+      echo "build_config=$build_config$temp_config" >> $GITHUB_ENV
   - name: '🏴 Set Initial FFmpeg Build Config'
     id: 'config'
     shell: msys2 {0}

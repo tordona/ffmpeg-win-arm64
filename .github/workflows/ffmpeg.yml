@@ -86,11 +86,12 @@ jobs:
       working-directory: ./config
       run: |
         echo "📢 Set Additional Linker Flags"
+        temp_config=" --extra-cflags=-DGMP_STATICLIB"
         if [[ ${{ inputs.build_type }} == "full" ]]; then
-          temp_config=" --extra-ldflags='-Wl,--allow-multiple-definition'"
+          temp_config+=" --extra-ldflags='-Wl,--allow-multiple-definition'"
           temp_config+=" --extra-cflags=-DLIBTWOLAME_STATIC"
-          echo "build_config=$build_config$temp_config" >> $GITHUB_ENV
         fi
+        echo "build_config=$build_config$temp_config" >> $GITHUB_ENV
     - name: '🏴 Set Initial FFmpeg Build Config'
       id: 'config'
       working-directory: ./config
