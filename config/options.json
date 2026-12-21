@@ -98,6 +98,13 @@
           }
         },
         {
+          "option": "libcurl",
+          "package": "curl",
+          "version": {
+            "min": "9.1"
+          }
+        },
+        {
           "option": "amf",
           "package": "amf-headers",
           "version": {
@@ -302,7 +309,7 @@
       "external": [
         {
           "option": "avisynth",
-          "package": "avisynth",
+          "package": "avisynthplus",
           "custom": "true",
           "version": {
             "min": "6"
@@ -663,7 +670,7 @@
         },
         {
           "option": "libvvenc",
-          "package": "libvvenc",
+          "package": "vvenc",
           "custom": "true",
           "version": {
             "min": "7"
@@ -691,11 +698,10 @@
           }
         },
         {
-          "option": "whisper",
-          "package": "whisper.cpp",
+          "option": "liblcevc-dec",
+          "package": "lcevcdec",
           "version": {
-            "min": "8",
-            "max": "8.1"
+            "min": "9.1"
           }
         }
       ],
