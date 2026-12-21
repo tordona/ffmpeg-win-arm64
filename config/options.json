@@ -91,15 +91,8 @@
     "standard": {
       "base": [
         {
-          "option": "gnutls",
-          "package": "gnutls",
-          "version": {
-            "min": "6"
-          }
-        },
-        {
-          "option": "gmp",
-          "package": "gmp",
+          "option": "openssl",
+          "package": "openssl",
           "version": {
             "min": "6"
           }

@@ -191,20 +191,6 @@ Usage:
         <td>✅</td>
      </tr>
      <tr>
-        <td>gmp</td>
-        <td>6</td>
-        <td> </td>
-        <td>gmp</td>
-        <td>✅</td>
-     </tr>
-     <tr>
-        <td>gnutls</td>
-        <td>6</td>
-        <td> </td>
-        <td>gnutls</td>
-        <td>✅</td>
-     </tr>
-     <tr>
         <td>ladspa</td>
         <td>6</td>
         <td> </td>

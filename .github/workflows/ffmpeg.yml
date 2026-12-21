@@ -86,7 +86,7 @@ jobs:
       working-directory: ./config
       run: |
         echo "📢 Set Additional Linker Flags"
-        temp_config=" --extra-cflags=-DGMP_STATICLIB"
+        temp_config=""
         if [[ ${{ inputs.build_type }} == "full" ]]; then
           temp_config+=" --extra-ldflags='-Wl,--allow-multiple-definition'"
           temp_config+=" --extra-cflags=-DLIBTWOLAME_STATIC"

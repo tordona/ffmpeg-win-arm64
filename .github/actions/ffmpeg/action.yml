@@ -62,7 +62,7 @@ runs:
     shell: msys2 {0}
     working-directory: ./config
     run: |
-      temp_config=" --extra-cflags=-DGMP_STATICLIB"
+      temp_config=""
       if [[ ${{ inputs.build_type }} == "full" ]]; then
         temp_config+=" --extra-cflags=-DLIBTWOLAME_STATIC"
         temp_config+=" --extra-cflags=-DCAIRO_WIN32_STATIC_BUILD"
