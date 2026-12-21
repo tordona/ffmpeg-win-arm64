@@ -704,6 +704,14 @@
           "version": {
             "min": "9.1"
           }
+        },
+        {
+          "option": "libastcenc",
+          "package": "astc-encoder",
+          "custom": "true",
+          "version": {
+            "min": "9.1"
+          }
         }
       ],
       "dependent": [
