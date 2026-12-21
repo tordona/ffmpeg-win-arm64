@@ -700,6 +700,7 @@
         {
           "option": "liblcevc-dec",
           "package": "lcevcdec",
+          "custom": "true",
           "version": {
             "min": "9.1"
           }
